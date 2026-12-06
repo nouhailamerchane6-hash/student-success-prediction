@@ -17,3 +17,14 @@ def check_missing_values(data):
 def clean_data(data): 
    """Supprimer les lignes contenant des valeurs manquantes.""" 
     return data.dropna() 
+
+import pandas as pd
+
+
+def clean_data(data):
+    """
+    Nettoyer les données en supprimant les lignes vides.
+    """
+    data = data.dropna()
+
+    return data
