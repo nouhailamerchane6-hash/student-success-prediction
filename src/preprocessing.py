@@ -28,3 +28,7 @@ def clean_data(data):
     data = data.dropna()
 
     return data
+
+def remove_duplicates(data):
+    data = data.drop_duplicates()
+    return data
