@@ -13,3 +13,13 @@ d'estimer le risque de non-reussite academique des etudiants.
 - Scikit-learn 
 - Git et GitHub 
 
+# Examiner les fichiers modifiés
+ git status   
+ # Différences entre le répertoire de travail et l'index 
+ git diff 
+ # Préparer le fichier
+  git add README.md   
+  # Différences entre l'index et le dernier commit 
+  git diff --staged 
+# Enregistrer la modification
+ git commit -m "Ajout des fonctionnalites prevues"  
